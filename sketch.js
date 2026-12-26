@@ -29,6 +29,7 @@ function setup() {
 
   document.body.style.margin = "0";
   document.body.style.overflow = "hidden";
+  document.body.style.backgroundColor = "#000000";
 
   let canvasSize = min(windowWidth, windowHeight);
 
