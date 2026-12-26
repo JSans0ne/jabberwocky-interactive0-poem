@@ -187,7 +187,7 @@ function draw() {
 
     currentPoemLine = currentPoemLine.replaceAll(
       "HERE",
-      userName || "my son"
+      userName || "my child"
     );
 
     // Ensure longer text fits inside the canvas.
